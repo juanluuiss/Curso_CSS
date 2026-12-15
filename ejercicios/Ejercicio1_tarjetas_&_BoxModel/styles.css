@@ -3,29 +3,35 @@ body {
 }
 
 h1 {
-    padding: 10px 15px 20px 25px;
+    padding: 10px 15px;
     text-align: center;
 }
 
+.contenedor {
+    display: flex;
+    flex: 1;
+
+}
+
 .tarjeta {
-    background-color: rgba(123, 342, 432, 0.2);
+    background-color: rgba(123, 255, 255, 0.2);
     border: 2px solid;
     border-color: black;
     border-radius: 15px;
     padding: 15px;
-    margin: 10px;
+    margin: 15px;
 }
 
-.destacada {
+.tarjeta.destacada {
     border: solid;
     border-color: blue;
-    border-radius: 30px;
+    border-radius: 15px;
     border-width: 5px;
 }
 
-.descripcion {
+p.descripcion {
     height: 70px;
-    overflow: scroll;
+    overflow: auto;
 }
 
 #elgoty {
