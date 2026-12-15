@@ -1,0 +1,101 @@
+#Titulo {
+    color: tomato;
+}
+
+p.especial {
+    color:mediumaquamarine;
+}
+
+p.texto {
+    color:slateblue;
+}
+
+/*El orden en el que se escribe css es importante*/
+
+/*
+Si dos reglas chocan:
+
+Gana la más específica: #id > .clase > etiqueta
+Si empatan, gana la que está escrita más abajo.
+*/
+
+div p {
+    color:aquamarine;
+}
+
+div h2, div h3 {
+    color:darkorange;
+}
+
+* {
+    font-size: 24px;
+    color: black;
+}
+  
+
+/*
+el elemento * selecciona todos los elementos y tiene especificidad 0:
+
+Cualquier otro selector le gana, sin importar el orden.
+Pero gana a los valores heredados del padre, porque se aplica directamente a cada elemento.
+*/
+
+/*
+.color {
+    color: #ff0000;
+}
+.color {
+color: rgb(255, 0, 0);
+}
+*/
+
+.color {
+    /* border: 5px red outset; */
+    /*
+    dotted
+    dashed
+    solid
+    double
+    groove
+    ridge
+    inset
+    outset
+    none
+    hidden
+    */
+
+    border-style: solid;
+    border-color: blue;
+    border-radius: 5px;
+    border-width: 2px;
+}
+
+#fondo {
+    background-color: rgba(0, 0, 0, 0.4);
+    background-image: url("images/coffee.png");
+    height: 200px;
+    
+    background: #f00 url("images/coffee.png") repeat-y right bottom /100px 100px;
+    
+}
+
+.margen {
+    background-color:rgb(207, 210, 30);
+    margin: 15px;
+    /*
+    arriba, derecha, abajo, izquierda.
+    */
+    padding: 30px 15px 5px; 
+
+    /*
+    Padding = espacio dentro de la caja, entre el contenido y el borde. Se pinta con el color de fondo de la caja.
+    Margin = espacio fuera de la caja, entre esta y las demás. Siempre es transparente.
+    */
+
+    border: solid 3px black; /*border va entre margin y padding*/
+    height: 100px;
+    width: 50px;
+    /*overflow: hidden; oculta el contenido que se sale de la caja*/
+    overflow: scroll; /*aparecen barras de desplazamiento si el contenido se sale de la caja*/
+}
+
